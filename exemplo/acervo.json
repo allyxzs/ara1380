@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "title": "Retrato de casamento, 1924",
+      "family": "Almeida",
+      "period": "1920s",
+      "source": "álbum familiar",
+      "provenance": 90,
+      "condition": 80,
+      "context": 85
+    },
+    {
+      "title": "Carta de travessia",
+      "family": "Rossi",
+      "period": "1910s",
+      "source": "baú da família",
+      "provenance": 75,
+      "condition": 60,
+      "context": 95
+    },
+    {
+      "title": "Foto sem legenda",
+      "family": "Desconhecida",
+      "period": "?",
+      "source": "feira de antiguidades",
+      "provenance": 30,
+      "condition": 70,
+      "context": 20
+    }
+  ]
+}
